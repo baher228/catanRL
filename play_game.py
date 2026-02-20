@@ -7,6 +7,8 @@ from action_manager import ActionManager
 from agents import RandomAgent, HumanAgent
 
 
+import utils.transport
+import utils.session
 def play_game(agents: list, max_turns: int = 100, verbose: bool = True):
     """
     Play a full game of Catan.
